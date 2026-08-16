@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
 :root {
+  --brighte-navy: #14263d;
+  --brighte-blue: #174b9b;
+  --brighte-yellow: #ffd23f;
+  --brighte-light: #f4f7fa;
+  --brighte-charcoal: #2d3748;
+  --brighte-grey: #64748b;
+  --brighte-green: #00c98b;
+  --brighte-dark: #171923;
+  --brighte-cream: #fff0df;
+  --brighte-soft-grey: #f5f6f5;
+  --brighte-accent: #ffbd59;
+  --brighte-dark-green: #0b2d26;
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #14263d;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-brighte-navy: var(--brighte-navy);
+  --color-brighte-blue: var(--brighte-blue);
+  --color-brighte-yellow: var(--brighte-yellow);
+  --color-brighte-light: var(--brighte-light);
+  --color-brighte-charcoal: var(--brighte-charcoal);
+  --color-brighte-grey: var(--brighte-grey);
+  --color-brighte-green: var(--brighte-green);
+  --color-brighte-dark: var(--brighte-dark);
+  --color-brighte-cream: var(--brighte-cream);
+  --color-brighte-soft-grey: var(--brighte-soft-grey);
+  --color-brighte-accent: var(--brighte-accent);
+  --color-brighte-dark-green: var(--brighte-dark-green);
+  --font-sans: var(--font-inter);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-clip {
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+
+@media (min-width: 768px) {
+  .hero-clip {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 8% 100%);
+  }
+}
+
+.testimonial-fade {
+  mask-image: linear-gradient(to right, transparent 0%, black 55%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 55%);
 }

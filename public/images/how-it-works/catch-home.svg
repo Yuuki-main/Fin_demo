@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 640" fill="none">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F0E8"/>
+      <stop offset="100%" stop-color="#E8E4DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="640" fill="url(#room)"/>
+  <rect x="80" y="120" width="400" height="280" rx="4" fill="#fff" stroke="#ddd"/>
+  <rect x="100" y="140" width="360" height="220" fill="#87CEEB" opacity="0.3"/>
+  <rect x="120" y="160" width="120" height="80" fill="#174B9B" opacity="0.5" rx="2"/>
+  <rect x="260" y="160" width="180" height="80" fill="#00C98B" opacity="0.3" rx="2"/>
+  <rect x="120" y="260" width="320" height="60" fill="#FFBD59" opacity="0.2" rx="2"/>
+  <rect x="180" y="440" width="200" height="12" fill="#ccc" rx="6"/>
+  <rect x="160" y="460" width="240" height="8" fill="#bbb" rx="4"/>
+  <circle cx="280" cy="520" r="40" fill="#5CB88A" opacity="0.3"/>
+</svg>

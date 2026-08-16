@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <circle cx="40" cy="28" r="14" fill="#C8102E"/>
+  <path d="M40 8 L44 20 L56 20 L46 28 L50 40 L40 32 L30 40 L34 28 L24 20 L36 20 Z" fill="#FFD23F"/>
+  <text x="40" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="bold" fill="#14263D">NSW</text>
+  <text x="40" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-size="5" fill="#14263D">GOVERNMENT</text>
+</svg>

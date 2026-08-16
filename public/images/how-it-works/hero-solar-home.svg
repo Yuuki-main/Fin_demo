@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87CEEB"/>
+      <stop offset="100%" stop-color="#E8F4FC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="560" fill="url(#sky)"/>
+  <rect x="0" y="280" width="1200" height="280" fill="#8B9E7A" opacity="0.3"/>
+  <polygon points="600,120 350,280 850,280" fill="#fff" opacity="0.95"/>
+  <rect x="380" y="280" width="440" height="200" fill="#fff" opacity="0.95"/>
+  <rect x="420" y="200" width="360" height="90" fill="#174B9B" opacity="0.75"/>
+  <line x1="440" y1="220" x2="760" y2="220" stroke="#0d3a6e" stroke-width="1.5" opacity="0.5"/>
+  <line x1="440" y1="245" x2="760" y2="245" stroke="#0d3a6e" stroke-width="1.5" opacity="0.5"/>
+  <line x1="440" y1="270" x2="760" y2="270" stroke="#0d3a6e" stroke-width="1.5" opacity="0.5"/>
+  <line x1="500" y1="200" x2="500" y2="290" stroke="#0d3a6e" stroke-width="1.5" opacity="0.5"/>
+  <line x1="580" y1="200" x2="580" y2="290" stroke="#0d3a6e" stroke-width="1.5" opacity="0.5"/>
+  <line x1="660" y1="200" x2="660" y2="290" stroke="#0d3a6e" stroke-width="1.5" opacity="0.5"/>
+  <line x1="740" y1="200" x2="740" y2="290" stroke="#0d3a6e" stroke-width="1.5" opacity="0.5"/>
+  <rect x="480" y="340" width="50" height="70" fill="#00C98B" opacity="0.5" rx="2"/>
+  <ellipse cx="600" cy="520" rx="400" ry="40" fill="#000" opacity="0.06"/>
+</svg>

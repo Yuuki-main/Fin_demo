@@ -1,0 +1,83 @@
+export const loginOptions = [
+  {
+    id: "customer",
+    title: "Customer login",
+    subtitle: "Check your account and manage payments",
+    href: "/login/customer",
+    portalName: "Customer Portal",
+    icon: "home-user",
+  },
+  {
+    id: "vendor",
+    title: "Vendor login",
+    subtitle: "Manage applications and leads",
+    href: "/login/vendor",
+    portalName: "Vendor Portal",
+    icon: "hard-hat",
+  },
+  {
+    id: "enterprise",
+    title: "Enterprise login",
+    subtitle: "View dashboard and pipeline",
+    href: "/login/enterprise",
+    portalName: "Enterprise Portal",
+    icon: "building",
+  },
+];
+
+export const loginCollage = [
+  {
+    id: "solar-install",
+    imageKey: "loginSolarInstall",
+    fallback: "/images/login/solar-install.svg",
+    alt: "Tradesperson installing solar panels",
+    heightClass: "h-[200px]",
+    column: 1,
+  },
+  {
+    id: "stat",
+    type: "stat",
+    column: 1,
+    heightClass: "h-[160px]",
+  },
+  {
+    id: "technician",
+    imageKey: "loginTechnician",
+    fallback: "/images/login/technician.svg",
+    alt: "Technician at work",
+    heightClass: "h-[180px]",
+    column: 1,
+  },
+  {
+    id: "solar-aerial",
+    imageKey: "loginSolarAerial",
+    fallback: "/images/login/solar-aerial.svg",
+    alt: "Solar panel installation aerial view",
+    heightClass: "h-[160px]",
+    column: 2,
+  },
+  {
+    id: "team",
+    imageKey: "loginTeam",
+    fallback: "/images/login/team.svg",
+    alt: "Installation team on site",
+    heightClass: "h-[220px]",
+    column: 2,
+  },
+  {
+    id: "rooftop",
+    imageKey: "loginRooftop",
+    fallback: "/images/login/rooftop.svg",
+    alt: "Rooftop solar panels",
+    heightClass: "h-[140px]",
+    column: 2,
+  },
+  {
+    id: "home-energy",
+    imageKey: "loginHomeEnergy",
+    fallback: "/images/login/home-energy.svg",
+    alt: "Sustainable home energy",
+    heightClass: "h-[180px]",
+    column: 2,
+  },
+];
