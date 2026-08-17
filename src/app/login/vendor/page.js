@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Vendor Login | Brighte",
-  description: "Vendor login portal for Brighte partners.",
+  title: "Vendor Login | Solvanta",
+  description: "Vendor login portal for Solvanta partners.",
 };
 
 export default function VendorLoginPage() {

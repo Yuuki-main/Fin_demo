@@ -6,7 +6,7 @@ export default function AcknowledgementFooter() {
           Acknowledgement of Country
         </h3>
         <p className="text-sm text-brighte-grey leading-relaxed">
-          Brighte acknowledges the Traditional Custodians of Country throughout
+          Solvanta acknowledges the Traditional Custodians of Country throughout
           Australia and their connections to land, sea and community. We pay our
           respect to Elders past and present and extend that respect to all
           Aboriginal and Torres Strait Islander peoples.

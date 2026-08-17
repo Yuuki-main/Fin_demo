@@ -7,23 +7,7 @@ import { X, Eye, EyeOff } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import { isValidCredentials, setAuthCookie } from "@/lib/auth";
-
-function BrighteLogoMark() {
-  return (
-    <div className="flex items-center justify-center gap-2.5">
-      <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-        <path d="M18 4C18 4 14 10 14 16C14 22 18 28 18 28" stroke="#00C98B" strokeWidth="2.5" strokeLinecap="round"/>
-        <path d="M18 4C18 4 22 10 22 16C22 22 18 28 18 28" stroke="#00a876" strokeWidth="2.5" strokeLinecap="round"/>
-        <path d="M4 18C4 18 10 14 16 14C22 14 28 18 28 18" stroke="#00C98B" strokeWidth="2.5" strokeLinecap="round"/>
-        <path d="M4 18C4 18 10 22 16 22C22 22 28 18 28 18" stroke="#5eebb5" strokeWidth="2.5" strokeLinecap="round"/>
-        <circle cx="18" cy="18" r="3" fill="#00C98B"/>
-      </svg>
-      <span className="text-2xl font-bold tracking-tight text-brighte-green">
-        Brighte
-      </span>
-    </div>
-  );
-}
+import SolvantaLogo from "@/components/SolvantaLogo";
 
 export default function LoginModal({ option, onClose }) {
   const router = useRouter();
@@ -111,7 +95,7 @@ export default function LoginModal({ option, onClose }) {
             </button>
 
             <div className="flex flex-col items-center text-center">
-              <BrighteLogoMark />
+              <SolvantaLogo className="h-10 w-auto" linked={false} />
 
               <h2
                 id="login-modal-title"
@@ -121,7 +105,7 @@ export default function LoginModal({ option, onClose }) {
               </h2>
 
               <p className="mt-3 text-sm text-brighte-grey leading-relaxed max-w-[300px]">
-                Log in to Brighte to continue to {option.portalName}.
+                Log in to Solvanta to continue to {option.portalName}.
               </p>
 
               <form onSubmit={handleSubmit} className="w-full mt-8 space-y-4">

@@ -13,14 +13,14 @@ function humanize(segment) {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const segments = Array.isArray(slug) ? slug : [slug];
-  const title = humanize(segments[segments.length - 1] || "Brighte");
-  return { title: `${title} | Brighte` };
+  const title = humanize(segments[segments.length - 1] || "Solvanta");
+  return { title: `${title} | Solvanta` };
 }
 
 export default async function GenericPage({ params }) {
   const { slug } = await params;
   const segments = Array.isArray(slug) ? slug : [slug];
-  const title = humanize(segments[segments.length - 1] || "Brighte");
+  const title = humanize(segments[segments.length - 1] || "Solvanta");
 
   return (
     <>
@@ -32,7 +32,7 @@ export default async function GenericPage({ params }) {
             {title}
           </h1>
           <p className="text-brighte-grey leading-relaxed">
-            This page is part of the Brighte demo. Full content for this section
+            This page is part of the Solvanta demo. Full content for this section
             is coming soon.
           </p>
         </div>

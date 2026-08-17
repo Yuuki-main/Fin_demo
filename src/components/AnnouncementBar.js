@@ -6,10 +6,10 @@ export default function AnnouncementBar({ variant = "navy" }) {
       <span className="text-white/90">
         Phone lines busy. Email us at{" "}
         <a
-          href="mailto:hello@brighte.com.au"
+          href="mailto:hello@solvanta.com.au"
           className="underline underline-offset-2 hover:text-white transition-colors"
         >
-          hello@brighte.com.au
+          hello@solvanta.com.au
         </a>
       </span>
     </div>

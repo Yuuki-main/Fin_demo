@@ -23,7 +23,7 @@ export default function Testimonial() {
             </svg>
 
             <blockquote className="text-sm sm:text-[15px] md:text-base leading-relaxed text-brighte-navy">
-              &ldquo;VERY GOOD SERVICE. Brighte approved my $3,000 loan within minutes.
+              &ldquo;VERY GOOD SERVICE. Solvanta approved my $3,000 loan within minutes.
               The installation went smoothly and the system proved to be
               everything I expected and more.&rdquo;
             </blockquote>
@@ -37,7 +37,7 @@ export default function Testimonial() {
           <div className="relative w-[36%] sm:w-[40%] shrink-0 testimonial-fade">
             <Image
               src={images.testimonialFamily}
-              alt="Happy Brighte customer family"
+              alt="Happy Solvanta customer family"
               fill
               className="object-cover object-center"
               sizes="(max-width: 1024px) 45vw, 400px"

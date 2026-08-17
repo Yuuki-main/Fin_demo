@@ -71,7 +71,7 @@ export default function ImpactSection() {
           transition={{ duration: 0.45, delay: 0.1 }}
           className="group flex items-center justify-center gap-2 w-full bg-brighte-yellow text-brighte-navy font-bold text-sm tracking-[0.14em] uppercase py-4 rounded-xl hover:bg-[#f5c820] transition-colors"
         >
-          Why Choose Brighte
+          Why Choose Solvanta
           <svg
             width="16"
             height="16"

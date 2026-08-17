@@ -9,7 +9,7 @@ import HowItWorksAcknowledgement from '@/components/how-it-works/HowItWorksAckno
 import SiteFooter from '@/components/SiteFooter'
 
 export const metadata = {
-  title: 'How It Works | Brighte',
+  title: 'How It Works | Solvanta',
   description:
     '3 simple steps to make sustainable and comfortable homes more affordable for everyday Australians.',
 }

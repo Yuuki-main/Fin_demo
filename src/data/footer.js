@@ -23,7 +23,7 @@ export const footerNav = {
     ],
   },
   brighte: {
-    title: "Brighte",
+    title: "Solvanta",
     links: [
       { label: "About us", href: "#" },
       { label: "Careers", href: "#" },

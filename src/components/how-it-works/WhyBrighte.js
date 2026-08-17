@@ -15,7 +15,7 @@ export default function WhyBrighte() {
           transition={{ duration: 0.5 }}
           className="text-[28px] md:text-[36px] font-extrabold text-brighte-dark text-center mb-12 md:mb-16 tracking-tight"
         >
-          Why Brighte?
+          Why Solvanta?
         </motion.h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6 mb-8">
@@ -25,7 +25,7 @@ export default function WhyBrighte() {
         </div>
 
         <p className="text-center text-sm text-brighte-dark/50 max-w-xl mx-auto">
-          *(Deloitte Access Economics - Brighte Consumer and Vendor Study 2019)
+          *(Deloitte Access Economics - Solvanta Consumer and Vendor Study 2019)
         </p>
       </div>
     </section>

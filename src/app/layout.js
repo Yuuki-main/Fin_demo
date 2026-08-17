@@ -9,7 +9,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Brighte | Home Energy Saver Loan",
+  title: "Solvanta | Home Energy Saver Loan",
   description:
     "Take control of your energy costs with a 0% interest, no-fee loan funded by the NSW Government.",
 };

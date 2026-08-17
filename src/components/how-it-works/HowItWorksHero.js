@@ -56,7 +56,7 @@ export default function HowItWorksHero() {
           >
             <DiagonalPattern />
             <h1 className="relative z-10 text-[44px] lg:text-[52px] font-extrabold text-white leading-[1.02] tracking-tight mb-5">
-              How Brighte works for our customers
+              How Solvanta works for our customers
             </h1>
             <p className="relative z-10 text-white/90 text-lg leading-relaxed mb-8 max-w-md">
               3 simple steps to make sustainable and comfortable homes more
@@ -82,7 +82,7 @@ export default function HowItWorksHero() {
         >
           <DiagonalPattern />
           <h1 className="relative z-10 text-[36px] font-extrabold text-white leading-[1.05] tracking-tight mb-4">
-            How Brighte works for our customers
+            How Solvanta works for our customers
           </h1>
           <p className="relative z-10 text-white/90 text-base leading-relaxed mb-6">
             3 simple steps to make sustainable and comfortable homes more

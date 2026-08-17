@@ -75,11 +75,11 @@ export default function HowItWorksAcknowledgement() {
               Acknowledgement of Country
             </h2>
             <p className="text-[17px] text-brighte-dark/70 leading-relaxed max-w-lg">
-              Brighte acknowledges Aboriginal and Torres Strait Islander peoples
+              Solvanta acknowledges Aboriginal and Torres Strait Islander peoples
               as the traditional custodians of our land - Australia. We pay our
               respect to them and their cultures and to the elders past, present
               and emerging. The Gadigal of the Eora Nation are the traditional
-              custodians of the land on which Brighte&apos;s office stands.
+              custodians of the land on which Solvanta&apos;s office stands.
             </p>
           </motion.div>
 

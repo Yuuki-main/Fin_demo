@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import {
   Home,
@@ -14,23 +13,7 @@ import {
 import { loginOptions, loginCollage } from "@/data/login";
 import { images } from "@/data/images";
 import LoginModal from "@/components/login/LoginModal";
-
-function BrighteLogo() {
-  return (
-    <Link href="/" className="inline-flex items-center gap-2.5 mb-10">
-      <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-        <path d="M18 4C18 4 14 10 14 16C14 22 18 28 18 28" stroke="#00C98B" strokeWidth="2.5" strokeLinecap="round"/>
-        <path d="M18 4C18 4 22 10 22 16C22 22 18 28 18 28" stroke="#00a876" strokeWidth="2.5" strokeLinecap="round"/>
-        <path d="M4 18C4 18 10 14 16 14C22 14 28 18 28 18" stroke="#00C98B" strokeWidth="2.5" strokeLinecap="round"/>
-        <path d="M4 18C4 18 10 22 16 22C22 22 28 18 28 18" stroke="#5eebb5" strokeWidth="2.5" strokeLinecap="round"/>
-        <circle cx="18" cy="18" r="3" fill="#00C98B"/>
-      </svg>
-      <span className="text-2xl font-bold tracking-tight text-brighte-dark-green">
-        Brighte
-      </span>
-    </Link>
-  );
-}
+import SolvantaLogo from "@/components/SolvantaLogo";
 
 function LoginIcon({ name }) {
   const iconClass = "w-5 h-5 text-brighte-green";
@@ -149,7 +132,7 @@ function LoginCollage() {
 function LoginFooter() {
   return (
     <footer className="mt-auto pt-10 text-xs text-brighte-grey leading-relaxed">
-      © 2026 Brighte Capital Pty Limited (ABN 74 609 165 906){" "}
+      © 2026 Solvanta Capital Pty Limited (ABN 74 609 165 906){" "}
       <a href="#" className="underline hover:text-brighte-dark transition-colors">
         Privacy policy
       </a>{" "}
@@ -168,7 +151,9 @@ export default function LoginOptions() {
       <div className="lg:grid lg:grid-cols-[45%_55%] min-h-[calc(100vh-96px)]">
         <div className="flex flex-col px-6 sm:px-10 lg:px-14 xl:px-20 py-10 lg:py-14 lg:min-h-[calc(100vh-96px)]">
           <div className="flex-1 flex flex-col justify-center max-w-md">
-            <BrighteLogo />
+            <div className="mb-10">
+              <SolvantaLogo className="h-10 w-auto" />
+            </div>
             <motion.h1
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}

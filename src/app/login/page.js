@@ -3,9 +3,9 @@ import Header from "@/components/Header";
 import LoginOptions from "@/components/login/LoginOptions";
 
 export const metadata = {
-  title: "Login | Brighte",
+  title: "Login | Solvanta",
   description:
-    "Log in to your Brighte account as a customer, vendor, or enterprise partner.",
+    "Log in to your Solvanta account as a customer, vendor, or enterprise partner.",
 };
 
 export default function LoginPage() {

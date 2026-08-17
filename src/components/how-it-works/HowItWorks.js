@@ -16,7 +16,7 @@ export default function HowItWorks() {
           className="text-center mb-16 md:mb-20 lg:mb-24"
         >
           <h2 className="text-[32px] md:text-[40px] lg:text-[44px] font-extrabold text-brighte-dark tracking-tight leading-tight">
-            How Brighte works
+            How Solvanta works
           </h2>
         </motion.div>
 

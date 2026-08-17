@@ -1,26 +1,5 @@
 import { footerNav, socialLinks } from "@/data/footer";
-
-function BrighteSunLogo() {
-  return (
-    <a href="/" className="inline-flex items-start gap-2.5 group">
-      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-        <path d="M18 4C18 4 14 10 14 16C14 22 18 28 18 28" stroke="#5CB88A" strokeWidth="2.5" strokeLinecap="round"/>
-        <path d="M18 4C18 4 22 10 22 16C22 22 18 28 18 28" stroke="#3D9970" strokeWidth="2.5" strokeLinecap="round"/>
-        <path d="M4 18C4 18 10 14 16 14C22 14 28 18 28 18" stroke="#5CB88A" strokeWidth="2.5" strokeLinecap="round"/>
-        <path d="M4 18C4 18 10 22 16 22C22 22 28 18 28 18" stroke="#7EC8A0" strokeWidth="2.5" strokeLinecap="round"/>
-        <path d="M8 8C8 8 12 12 16 14" stroke="#3D9970" strokeWidth="2" strokeLinecap="round"/>
-        <path d="M28 8C28 8 24 12 20 14" stroke="#7EC8A0" strokeWidth="2" strokeLinecap="round"/>
-        <path d="M8 28C8 28 12 24 16 22" stroke="#7EC8A0" strokeWidth="2" strokeLinecap="round"/>
-        <path d="M28 28C28 28 24 24 20 22" stroke="#3D9970" strokeWidth="2" strokeLinecap="round"/>
-        <circle cx="18" cy="18" r="3" fill="#5CB88A"/>
-      </svg>
-      <div className="leading-none pt-0.5">
-        <span className="block text-[22px] font-bold text-[#1a2e1a] tracking-tight">Brighte</span>
-        <span className="block text-[15px] font-medium text-[#5CB88A] text-right -mt-0.5">sun</span>
-      </div>
-    </a>
-  );
-}
+import SolvantaLogo from "@/components/SolvantaLogo";
 
 function FacebookIcon() {
   return (
@@ -115,7 +94,7 @@ export default function SiteFooter() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[minmax(180px,220px)_repeat(4,1fr)] gap-10 lg:gap-6 xl:gap-10 mb-12 md:mb-16">
           {/* Brand + social */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <BrighteSunLogo />
+            <SolvantaLogo className="h-11 w-auto" />
             <div className="flex items-center gap-2.5 mt-6">
               {socialLinks.map((social) => {
                 const Icon = socialIconMap[social.id];
@@ -153,7 +132,7 @@ export default function SiteFooter() {
             <FooterLinks links={footerNav.partners.links} />
           </div>
 
-          {/* Brighte */}
+          {/* Solvanta */}
           <div>
             <div className="hidden lg:block h-[28px] mb-5" aria-hidden="true" />
             <h4 className="text-[15px] font-bold text-[#1a2e1a] mb-3 md:mb-4">
@@ -177,7 +156,7 @@ export default function SiteFooter() {
         {/* App download */}
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-5 md:gap-8 pb-10 md:pb-12 border-b border-gray-200">
           <p className="text-[15px] md:text-base font-medium text-[#1a2e1a] max-w-md leading-snug">
-            Download the Brighte app to manage your account anytime, anywhere
+            Download the Solvanta app to manage your account anytime, anywhere
           </p>
           <div className="flex flex-wrap items-center gap-3 shrink-0">
             <AppStoreBadge />
@@ -188,14 +167,14 @@ export default function SiteFooter() {
         {/* Legal */}
         <div className="pt-6 md:pt-8 space-y-2">
           <p className="text-[13px] text-[#1a2e1a]/70">
-            © 2026 Brighte Capital Pty Limited (ABN 74 609 165 906)
+            © 2026 Solvanta Capital Pty Limited (ABN 74 609 165 906)
             <span className="mx-1.5">·</span>
             <a href="#" className="hover:text-[#1a2e1a] transition-colors">Privacy policy</a>
             <span className="mx-1.5">·</span>
             <a href="#" className="hover:text-[#1a2e1a] transition-colors">Site terms</a>
           </p>
           <p className="text-[13px] text-[#1a2e1a]/70 leading-relaxed max-w-4xl">
-            Australian Credit Licence Number 508217. All applications are subject to Brighte&apos;s credit
+            Australian Credit Licence Number 508217. All applications are subject to Solvanta&apos;s credit
             approval criteria. Fees, Terms and Conditions apply.
           </p>
         </div>

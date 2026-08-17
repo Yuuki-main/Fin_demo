@@ -1,12 +1,12 @@
 export const householdsMenu = {
   left: {
-    title: "NEW TO BRIGHTE",
+    title: "NEW TO SOLVANTA",
     subtitle: "Explore finance options",
     icon: "sparkles",
     items: [
       { label: "0% Interest Payment Plan", icon: "percent", href: "/households/zero-interest-payment-plan" },
-      { label: "Brighte Green Loan", icon: "leaf", href: "/households/green-loan" },
-      { label: "Brighte Personal Loan", icon: "user", href: "/households/personal-loan" },
+      { label: "Solvanta Green Loan", icon: "leaf", href: "/households/green-loan" },
+      { label: "Solvanta Personal Loan", icon: "user", href: "/households/personal-loan" },
       { label: "HEUF Discounted Green Loan", icon: "tag", href: "/households/heuf-discounted-green-loan" },
       {
         label: "NSW Home Energy Saver Loan",
@@ -36,7 +36,7 @@ export const householdsMenu = {
     icon: "user-circle",
     items: [
       { label: "Manage my account", icon: "user-circle", href: "/households/manage-my-account" },
-      { label: "Get the Brighte app", icon: "smartphone", href: "/households/get-the-brighte-app" },
+      { label: "Get the Solvanta app", icon: "smartphone", href: "/households/get-the-brighte-app" },
       { label: "Help centre", icon: "help-circle", href: "/households/help-centre" },
     ],
   },
@@ -45,7 +45,7 @@ export const householdsMenu = {
 export const vendorsMenu = {
   left: {
     title: "NEW VENDORS",
-    subtitle: "Get started with Brighte",
+    subtitle: "Get started with Solvanta",
     icon: "handshake",
     items: [
       { label: "Why partner with us?", icon: "user", href: "/vendors/why-partner-with-us" },
@@ -58,7 +58,7 @@ export const vendorsMenu = {
     subtitle: "Manage and grow your business",
     icon: "user",
     cardItems: [
-      { label: "Get the Brighte vendor app", icon: "smartphone", href: "/vendors/vendor-app" },
+      { label: "Get the Solvanta vendor app", icon: "smartphone", href: "/vendors/vendor-app" },
       { label: "Marketing hub", icon: "megaphone", href: "/vendors/marketing-hub" },
       { label: "Support", icon: "headphones", href: "/vendors/support" },
     ],

@@ -59,7 +59,7 @@ export default function Hero() {
             >
               Home Energy
               <br />
-              Saver loan by Brighte
+              Saver loan by Solvanta
             </motion.h1>
 
             <motion.p

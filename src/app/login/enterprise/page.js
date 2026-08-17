@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Enterprise Login | Brighte",
-  description: "Enterprise login portal for Brighte partners.",
+  title: "Enterprise Login | Solvanta",
+  description: "Enterprise login portal for Solvanta partners.",
 };
 
 export default function EnterpriseLoginPage() {

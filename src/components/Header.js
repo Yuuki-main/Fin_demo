@@ -10,33 +10,7 @@ import { hasAuthCookie, clearAuthCookie } from "@/lib/auth";
 import HouseholdsDropdown from "@/components/navigation/HouseholdsDropdown";
 import VendorsDropdown from "@/components/navigation/VendorsDropdown";
 import EnterpriseDropdown from "@/components/navigation/EnterpriseDropdown";
-
-function BrighteLogo({ variant = "navy" }) {
-  if (variant === "green") {
-    return (
-      <a href="/" className="flex items-center gap-2 shrink-0">
-        <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-          <path d="M18 4C18 4 14 10 14 16C14 22 18 28 18 28" stroke="#00C98B" strokeWidth="2.5" strokeLinecap="round"/>
-          <path d="M18 4C18 4 22 10 22 16C22 22 18 28 18 28" stroke="#00a876" strokeWidth="2.5" strokeLinecap="round"/>
-          <path d="M4 18C4 18 10 14 16 14C22 14 28 18 28 18" stroke="#00C98B" strokeWidth="2.5" strokeLinecap="round"/>
-          <path d="M4 18C4 18 10 22 16 22C22 22 28 18 28 18" stroke="#5eebb5" strokeWidth="2.5" strokeLinecap="round"/>
-          <circle cx="18" cy="18" r="3" fill="#00C98B"/>
-        </svg>
-        <span className="text-xl font-bold tracking-tight text-brighte-dark-green">
-          Brighte
-        </span>
-      </a>
-    );
-  }
-
-  return (
-    <a href="/" className="flex items-center shrink-0">
-      <span className="text-2xl font-bold tracking-tight text-brighte-navy">
-        Bright<span className="text-brighte-yellow">e</span>
-      </span>
-    </a>
-  );
-}
+import SolvantaLogo from "@/components/SolvantaLogo";
 
 const navHrefMap = {
   "HOW IT WORKS": "/how-it-works",
@@ -136,7 +110,7 @@ export default function Header({ variant = "navy" }) {
       >
         <div className="mx-auto max-w-[1240px] px-5 lg:px-8">
           <div className="flex items-center justify-between h-16">
-            <BrighteLogo variant={variant} />
+            <SolvantaLogo priority />
 
             <nav className="flex items-center gap-1">
               {navLinks.map((link) => {
@@ -229,7 +203,7 @@ export default function Header({ variant = "navy" }) {
       {/* Mobile + tablet top bar (no dropdown hover zone) */}
       <div className="lg:hidden mx-auto max-w-[1240px] px-5">
         <div className="flex items-center justify-between h-16">
-          <BrighteLogo variant={variant} />
+          <SolvantaLogo priority />
           <button
             type="button"
             className={`p-2 -mr-2 ${iconColor}`}
