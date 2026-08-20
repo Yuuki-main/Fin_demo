@@ -1,6 +1,6 @@
-"use client";
+'use client'
 
-import { motion } from "framer-motion";
+import { motion } from 'framer-motion'
 
 export default function ImpactVisual() {
   return (
@@ -21,5 +21,5 @@ export default function ImpactVisual() {
         className="absolute inset-0 h-full w-full object-cover"
       />
     </motion.div>
-  );
+  )
 }
