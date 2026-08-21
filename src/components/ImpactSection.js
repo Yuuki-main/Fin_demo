@@ -1,9 +1,9 @@
-"use client";
+'use client'
 
-import { motion } from "framer-motion";
-import { impactStats, schemeCards } from "@/data/home";
-import { StatsFlow } from "./ImpactStat";
-import ImpactVisual from "./ImpactVisual";
+import { motion } from 'framer-motion'
+import { impactStats, schemeCards } from '@/data/home'
+import { StatsFlow } from './ImpactStat'
+import ImpactVisual from './ImpactVisual'
 
 export default function ImpactSection() {
   return (
@@ -20,7 +20,7 @@ export default function ImpactSection() {
         </motion.h2>
 
         {/* Stats + visual */}
-        <div className="grid grid-cols-1 lg:grid-cols-[1fr_1fr] gap-6 lg:gap-10 items-start mb-6">
+        <div className="grid grid-cols-1 lg:grid-cols-[400px_1fr] gap-6 lg:gap-10 items-start mb-6">
           <div>
             <StatsFlow stats={impactStats} />
 
@@ -34,9 +34,9 @@ export default function ImpactSection() {
                   viewport={{ once: true }}
                   transition={{ duration: 0.45 }}
                   className={`rounded-xl px-5 py-4 ${
-                    scheme.variant === "blue"
-                      ? "bg-brighte-navy text-white"
-                      : "bg-brighte-yellow text-brighte-navy"
+                    scheme.variant === 'blue'
+                      ? 'bg-brighte-navy text-white'
+                      : 'bg-brighte-yellow text-brighte-navy'
                   }`}
                 >
                   <div className="text-xs font-bold tracking-wide opacity-90 mb-1">
@@ -44,7 +44,7 @@ export default function ImpactSection() {
                   </div>
                   <div
                     className={`text-2xl md:text-[28px] font-extrabold leading-tight ${
-                      scheme.variant === "blue" ? "text-brighte-yellow" : ""
+                      scheme.variant === 'blue' ? 'text-brighte-yellow' : ''
                     }`}
                   >
                     {scheme.amount}
@@ -90,5 +90,5 @@ export default function ImpactSection() {
         </motion.a>
       </div>
     </section>
-  );
+  )
 }

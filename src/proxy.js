@@ -33,6 +33,6 @@ export function proxy(request) {
 export const config = {
   matcher: [
     // Exclude static assets, image optimization, and the favicon from the guard.
-    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|css|js|woff|woff2|ttf|eot|json)$).*)",
+    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|css|js|woff|woff2|ttf|eot|json|mp4|webm)$).*)",
   ],
 };
