@@ -7,6 +7,7 @@ const AUTH_COOKIE = "fintech_auth";
 function isPublicPath(pathname) {
   return (
     pathname === "/" ||
+    pathname === "/apply" ||
     pathname === "/login" ||
     pathname.startsWith("/login/")
   );

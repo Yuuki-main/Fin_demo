@@ -84,7 +84,7 @@ export default function Hero() {
               className="flex flex-col sm:flex-row gap-3 md:gap-4"
             >
               <a
-                href="#"
+                href="/apply"
                 className="group flex items-center gap-3 bg-brighte-blue text-white rounded-lg px-4 py-4 md:px-5 md:py-4 flex-1 max-w-[220px] hover:bg-[#123d7a] transition-colors shadow-sm"
               >
                 <HomeIcon />
